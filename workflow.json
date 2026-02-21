@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "GitHub Repo & Issues Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "proposal_orchestrator",
+      "type": "Agent",
+      "label": "Proposal Orchestrator (Manager)",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "requirements_extractor",
+      "type": "Agent",
+      "label": "Requirements Extractor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "architecture_advisor",
+      "type": "Agent",
+      "label": "Architecture Advisor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "proposal_composer",
+      "type": "Agent",
+      "label": "Proposal Composer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Generated Proposal",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "proposal_orchestrator"
+    },
+    {
+      "source": "proposal_orchestrator",
+      "target": "requirements_extractor"
+    },
+    {
+      "source": "proposal_orchestrator",
+      "target": "architecture_advisor"
+    },
+    {
+      "source": "proposal_orchestrator",
+      "target": "proposal_composer"
+    },
+    {
+      "source": "proposal_orchestrator",
+      "target": "output_node"
+    }
+  ]
+}

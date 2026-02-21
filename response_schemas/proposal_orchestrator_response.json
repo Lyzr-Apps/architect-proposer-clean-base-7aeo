@@ -1,0 +1,166 @@
+{
+  "agent_name": "Proposal Orchestrator",
+  "agent_id": "6999f810d3d55ea1a1fd70c6",
+  "description": "Coordinates the end-to-end proposal generation workflow \u2014 routes GitHub context to Requirements Extractor, feeds structured requirements to Architecture Advisor and Proposal Composer, and aggregates all outputs into a single cohesive draft proposal.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "proposal_title": "string",
+    "executive_summary": "string",
+    "requirements_summary": "string",
+    "total_requirements_count": "number",
+    "functional_requirements": [
+      {
+        "id": "string",
+        "title": "string",
+        "description": "string",
+        "priority": "string",
+        "source_issue": "string"
+      }
+    ],
+    "non_functional_requirements": [
+      {
+        "id": "string",
+        "title": "string",
+        "description": "string",
+        "priority": "string",
+        "category": "string"
+      }
+    ],
+    "architecture_overview": "string",
+    "best_practices": [
+      {
+        "title": "string",
+        "description": "string",
+        "impact": "string",
+        "effort": "string",
+        "category": "string"
+      }
+    ],
+    "cost_optimization": [
+      {
+        "strategy": "string",
+        "description": "string",
+        "estimated_savings": "string"
+      }
+    ],
+    "security_compliance": [
+      {
+        "requirement": "string",
+        "recommendation": "string",
+        "framework": "string",
+        "priority": "string"
+      }
+    ],
+    "technology_stack": [
+      {
+        "component": "string",
+        "technology": "string",
+        "justification": "string"
+      }
+    ],
+    "design_patterns": [
+      {
+        "pattern": "string",
+        "use_case": "string",
+        "justification": "string"
+      }
+    ],
+    "implementation_plan": [
+      {
+        "phase": "string",
+        "description": "string",
+        "deliverables": "string",
+        "duration": "string"
+      }
+    ],
+    "cost_analysis": "string",
+    "timeline": "string",
+    "risks_and_mitigations": "string",
+    "assumptions_and_constraints": "string"
+  },
+  "example_response": {
+    "proposal_title": "sample string",
+    "executive_summary": "sample string",
+    "requirements_summary": "sample string",
+    "total_requirements_count": 0,
+    "functional_requirements": [
+      {
+        "id": "sample string",
+        "title": "sample string",
+        "description": "sample string",
+        "priority": "sample string",
+        "source_issue": "sample string"
+      }
+    ],
+    "non_functional_requirements": [
+      {
+        "id": "sample string",
+        "title": "sample string",
+        "description": "sample string",
+        "priority": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "architecture_overview": "sample string",
+    "best_practices": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "impact": "sample string",
+        "effort": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "cost_optimization": [
+      {
+        "strategy": "sample string",
+        "description": "sample string",
+        "estimated_savings": "sample string"
+      }
+    ],
+    "security_compliance": [
+      {
+        "requirement": "sample string",
+        "recommendation": "sample string",
+        "framework": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "technology_stack": [
+      {
+        "component": "sample string",
+        "technology": "sample string",
+        "justification": "sample string"
+      }
+    ],
+    "design_patterns": [
+      {
+        "pattern": "sample string",
+        "use_case": "sample string",
+        "justification": "sample string"
+      }
+    ],
+    "implementation_plan": [
+      {
+        "phase": "sample string",
+        "description": "sample string",
+        "deliverables": "sample string",
+        "duration": "sample string"
+      }
+    ],
+    "cost_analysis": "sample string",
+    "timeline": "sample string",
+    "risks_and_mitigations": "sample string",
+    "assumptions_and_constraints": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "agent_name": "Architecture Advisor Agent",
+  "agent_id": "6999f7f8d3d55ea1a1fd70c2",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "architecture_overview": "string",
+    "best_practices": [
+      {
+        "title": "string",
+        "description": "string",
+        "impact": "string",
+        "effort": "string",
+        "category": "string"
+      }
+    ],
+    "cost_optimization": [
+      {
+        "strategy": "string",
+        "description": "string",
+        "estimated_savings": "string",
+        "implementation_notes": "string"
+      }
+    ],
+    "security_compliance": [
+      {
+        "requirement": "string",
+        "recommendation": "string",
+        "framework": "string",
+        "priority": "string"
+      }
+    ],
+    "technology_recommendations": [
+      {
+        "component": "string",
+        "technology": "string",
+        "rationale": "string",
+        "alternatives": "string"
+      }
+    ],
+    "design_patterns": [
+      {
+        "pattern": "string",
+        "use_case": "string",
+        "justification": "string"
+      }
+    ]
+  }
+}

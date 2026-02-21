@@ -1,0 +1,75 @@
+{
+  "agents": {
+    "proposal_orchestrator": {
+      "agent_id": "6999f810d3d55ea1a1fd70c6",
+      "name": "Proposal Orchestrator",
+      "role": "manager",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "file_output": true,
+      "image_output_config": null,
+      "voice_config": null,
+      "managed_agents": [
+        "6999f7f88878280b4925c069",
+        "6999f7f8d3d55ea1a1fd70c2",
+        "6999f7d5f6d0f69291ed8c63"
+      ],
+      "tool_configs": []
+    },
+    "requirements_extractor": {
+      "agent_id": "6999f7f88878280b4925c069",
+      "name": "Requirements Extractor Agent",
+      "role": "sub-agent",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "file_output": false,
+      "image_output_config": null,
+      "voice_config": null,
+      "managed_agents": [],
+      "tool_configs": [
+        {
+          "tool_name": "github",
+          "tool_source": "composio",
+          "action_names": [
+            "GITHUB_LIST_ISSUES_FOR_A_REPOSITORY",
+            "GITHUB_GET_AN_ISSUE"
+          ]
+        }
+      ]
+    },
+    "architecture_advisor": {
+      "agent_id": "6999f7f8d3d55ea1a1fd70c2",
+      "name": "Architecture Advisor Agent",
+      "role": "sub-agent",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "file_output": false,
+      "image_output_config": null,
+      "voice_config": null,
+      "managed_agents": [],
+      "tool_configs": []
+    },
+    "proposal_composer": {
+      "agent_id": "6999f7d5f6d0f69291ed8c63",
+      "name": "Proposal Composer Agent",
+      "role": "sub-agent",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "file_output": false,
+      "image_output_config": null,
+      "voice_config": null,
+      "managed_agents": [],
+      "tool_configs": []
+    }
+  },
+  "primary_agent_id": "6999f810d3d55ea1a1fd70c6",
+  "primary_agent_name": "Proposal Orchestrator"
+}

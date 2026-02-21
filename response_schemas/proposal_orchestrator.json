@@ -1,0 +1,82 @@
+{
+  "agent_name": "Proposal Orchestrator",
+  "agent_id": "6999f810d3d55ea1a1fd70c6",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "proposal_title": "string",
+    "executive_summary": "string",
+    "requirements_summary": "string",
+    "total_requirements_count": "number",
+    "functional_requirements": [
+      {
+        "id": "string",
+        "title": "string",
+        "description": "string",
+        "priority": "string",
+        "source_issue": "string"
+      }
+    ],
+    "non_functional_requirements": [
+      {
+        "id": "string",
+        "title": "string",
+        "description": "string",
+        "priority": "string",
+        "category": "string"
+      }
+    ],
+    "architecture_overview": "string",
+    "best_practices": [
+      {
+        "title": "string",
+        "description": "string",
+        "impact": "string",
+        "effort": "string",
+        "category": "string"
+      }
+    ],
+    "cost_optimization": [
+      {
+        "strategy": "string",
+        "description": "string",
+        "estimated_savings": "string"
+      }
+    ],
+    "security_compliance": [
+      {
+        "requirement": "string",
+        "recommendation": "string",
+        "framework": "string",
+        "priority": "string"
+      }
+    ],
+    "technology_stack": [
+      {
+        "component": "string",
+        "technology": "string",
+        "justification": "string"
+      }
+    ],
+    "design_patterns": [
+      {
+        "pattern": "string",
+        "use_case": "string",
+        "justification": "string"
+      }
+    ],
+    "implementation_plan": [
+      {
+        "phase": "string",
+        "description": "string",
+        "deliverables": "string",
+        "duration": "string"
+      }
+    ],
+    "cost_analysis": "string",
+    "timeline": "string",
+    "risks_and_mitigations": "string",
+    "assumptions_and_constraints": "string"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "agent_name": "Proposal Composer Agent",
+  "agent_id": "6999f7d5f6d0f69291ed8c63",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "proposal_title": "string",
+    "executive_summary": "string",
+    "requirements_section": "string",
+    "architecture_overview": "string",
+    "technology_stack": [
+      {
+        "component": "string",
+        "technology": "string",
+        "justification": "string"
+      }
+    ],
+    "implementation_plan": [
+      {
+        "phase": "string",
+        "description": "string",
+        "deliverables": "string",
+        "duration": "string"
+      }
+    ],
+    "security_compliance": "string",
+    "cost_analysis": "string",
+    "timeline": "string",
+    "risks_and_mitigations": "string",
+    "assumptions_and_constraints": "string"
+  }
+}
